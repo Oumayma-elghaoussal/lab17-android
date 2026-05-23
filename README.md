@@ -219,3 +219,19 @@ dependencies {
 | ✅ `PendingIntent.FLAG_IMMUTABLE` | Requis depuis API 31 |
 | ✅ Unbind dans `onStop()` | Évite les fuites de mémoire |
 | ✅ Permission runtime (API 33) | `POST_NOTIFICATIONS` demandée au clic |
+
+
+interface 
+
+<img width="644" height="1020" alt="image" src="https://github.com/user-attachments/assets/68f7b779-e435-4223-8cf7-df909d1a6ddb" />
+
+démarrer le service 
+
+<img width="647" height="1022" alt="image" src="https://github.com/user-attachments/assets/2746a67c-a077-488c-9ae9-3128e8b987ee" />
+
+
+arreter le service : 
+
+<img width="643" height="1025" alt="image" src="https://github.com/user-attachments/assets/0462f906-6782-4fa7-8839-6aa5a5e9e7af" />
+
+
